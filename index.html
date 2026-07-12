@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haribabu S — Full-Stack Web Developer</title>
+<meta name="description" content="Haribabu S is a Full-Stack Web Developer with 3+ years building CRM, POS, taxi-booking, and church management platforms using Laravel, PHP, React.js, MySQL and Redis.">
+<meta name="keywords" content="Haribabu S, Full Stack Developer, Laravel Developer, React Developer, PHP Developer, Madurai">
+<meta name="author" content="Haribabu S">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Haribabu S — Full-Stack Web Developer">
+<meta property="og:description" content="Full-Stack Web Developer specializing in Laravel, React.js and REST APIs — POS, CRM, and on-demand booking platforms.">
+<meta property="og:type" content="website">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230A1122'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='700' fill='%2322D3EE' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Devicon (tech logos) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.16.0/devicon.min.css">
+<!-- Font Awesome (social + UI icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ CUSTOM CURSOR / PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ PARTICLE CANVAS ============ -->
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar" id="mainNav" aria-label="Primary">
+  <div class="container">
+    <a class="navbar-brand" href="#hero">
+      <span class="brand-mark">&lt;</span>Hari<span class="text-grad">babu</span><span class="brand-mark">/&gt;</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-lg-2 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#stack">Stack</a></li>
+        <li class="nav-item">
+          <a class="btn btn-nav-cta" href="#contact">Contact <i class="fa-solid fa-arrow-right ms-1"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="hero-section">
+  <div class="container hero-grid">
+
+    <div class="hero-copy reveal-up">
+      <div class="status-pill mono">
+        <span class="status-dot"></span> Available for opportunities
+      </div>
+
+      <h1 class="hero-title">
+        Hi, I'm <span class="text-grad">Haribabu S</span>
+      </h1>
+      <h2 class="hero-role mono">
+        <span id="typewriter"></span><span class="caret">|</span>
+      </h2>
+
+      <p class="hero-intro">
+        Full-Stack Web Developer with <strong class="text-grad-soft">3+ years</strong> of experience building
+        scalable web applications across CRM, Church Management, Accounting, POS, and Taxi Booking platforms —
+        shipping production APIs with Laravel, React.js, MySQL, PostgreSQL and Redis, and deploying them on
+        Digital Ocean and cPanel.
+      </p>
+
+      <div class="hero-actions">
+        <a href="assets/resume.pdf" download class="btn btn-primary-grad">
+          <i class="fa-solid fa-download me-2"></i>Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline-glass">
+          <i class="fa-regular fa-paper-plane me-2"></i>Contact Me
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/haribabu-s-841433166" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:harisantharam99@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        <a href="tel:+918015682346" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal-up" data-delay="150">
+      <div class="avatar-frame">
+        <img src="images/profile-placeholder.svg" alt="Haribabu S — Full-Stack Web Developer" class="avatar-img" loading="eager" width="480" height="480">
+        <span class="avatar-ring"></span>
+      </div>
+
+      <div class="terminal-card glass-card mono">
+        <div class="terminal-head">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">hari@portfolio ~ %</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="out">Haribabu S — Full-Stack Web Developer</p>
+          <p><span class="prompt">$</span> location</p>
+          <p class="out">Madurai, India</p>
+          <p><span class="prompt">$</span> stack --top</p>
+          <p class="out">Laravel · React.js · MySQL · Redis</p>
+          <p><span class="prompt">$</span> status</p>
+          <p class="out ok">✓ open to new roles</p>
+          <p class="typing-line"><span class="prompt">$</span> <span id="liveType"></span><span class="caret">_</span></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section-block">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/about</p>
+    <h2 class="section-title reveal-up">About Me</h2>
+
+    <div class="row gy-4 align-items-start">
+      <div class="col-lg-7 reveal-up">
+        <p class="about-lead">
+          Haribabu is a full-stack developer who has spent the last three years turning business operations
+          into working software — from card-swipe checkouts and kitchen display screens to driver dispatch
+          engines and church membership records.
+        </p>
+        <p class="about-body">
+          He builds primarily on <strong>PHP and Laravel</strong> for the backend, pairing it with
+          <strong>React.js</strong> on the front end and <strong>MySQL, PostgreSQL and Redis</strong> for data.
+          His work spans RESTful API design, payment gateway integration (Razorpay, RapydPay), real-time
+          features with WebSockets and Firebase, and secure deployment via Docker, Digital Ocean and cPanel.
+          He also folds AI-assisted workflows — GitHub Copilot, Claude Code, and prompt engineering — into his
+          day-to-day development to ship faster without cutting corners.
+        </p>
+
+        <div class="about-info-grid">
+          <div class="info-chip">
+            <i class="fa-solid fa-building"></i>
+            <div>
+              <span class="info-label mono">Current company</span>
+              <span class="info-value">Warely Technology</span>
+            </div>
+          </div>
+          <div class="info-chip">
+            <i class="fa-solid fa-briefcase"></i>
+            <div>
+              <span class="info-label mono">Current role</span>
+              <span class="info-value">Web Developer</span>
+            </div>
+          </div>
+          <div class="info-chip">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <span class="info-label mono">Education</span>
+              <span class="info-value">B.E. Computer Science</span>
+            </div>
+          </div>
+          <div class="info-chip">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span class="info-label mono">Based in</span>
+              <span class="info-value">Madurai, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5 reveal-up" data-delay="150">
+        <div class="counters-grid">
+          <div class="glass-card counter-card">
+            <span class="counter-num" data-target="3" data-suffix="+">0</span>
+            <span class="counter-label">Years Experience</span>
+          </div>
+          <div class="glass-card counter-card">
+            <span class="counter-num" data-target="6" data-suffix="+">0</span>
+            <span class="counter-label">Production Platforms</span>
+          </div>
+          <div class="glass-card counter-card">
+            <span class="counter-num" data-target="2" data-suffix="">0</span>
+            <span class="counter-label">Companies</span>
+          </div>
+          <div class="glass-card counter-card">
+            <span class="counter-num" data-target="15" data-suffix="+">0</span>
+            <span class="counter-label">Tech &amp; Tools</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section-block alt-bg">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/skills</p>
+    <h2 class="section-title reveal-up">Skills</h2>
+    <p class="section-sub reveal-up">Grouped the way Haribabu actually uses them on the job.</p>
+
+    <div class="row g-4" id="skillsGrid">
+
+      <div class="col-md-6 col-lg-4 reveal-up">
+        <div class="glass-card skill-card">
+          <div class="skill-card-head"><i class="fa-solid fa-display"></i><h3>Frontend</h3></div>
+          <ul class="skill-bars">
+            <li><span>HTML / CSS</span><div class="bar"><i style="--w:95%"></i></div></li>
+            <li><span>JavaScript</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>React.js</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>jQuery</span><div class="bar"><i style="--w:80%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal-up" data-delay="100">
+        <div class="glass-card skill-card">
+          <div class="skill-card-head"><i class="fa-solid fa-server"></i><h3>Backend</h3></div>
+          <ul class="skill-bars">
+            <li><span>PHP</span><div class="bar"><i style="--w:92%"></i></div></li>
+            <li><span>Laravel</span><div class="bar"><i style="--w:92%"></i></div></li>
+            <li><span>REST APIs</span><div class="bar"><i style="--w:90%"></i></div></li>
+            <li><span>OOP</span><div class="bar"><i style="--w:88%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal-up" data-delay="200">
+        <div class="glass-card skill-card">
+          <div class="skill-card-head"><i class="fa-solid fa-database"></i><h3>Databases</h3></div>
+          <ul class="skill-bars">
+            <li><span>MySQL</span><div class="bar"><i style="--w:90%"></i></div></li>
+            <li><span>PostgreSQL</span><div class="bar"><i style="--w:80%"></i></div></li>
+            <li><span>Redis</span><div class="bar"><i style="--w:78%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal-up">
+        <div class="glass-card skill-card">
+          <div class="skill-card-head"><i class="fa-brands fa-git-alt"></i><h3>Version Control</h3></div>
+          <ul class="skill-bars">
+            <li><span>Git</span><div class="bar"><i style="--w:88%"></i></div></li>
+            <li><span>GitHub</span><div class="bar"><i style="--w:88%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal-up" data-delay="100">
+        <div class="glass-card skill-card">
+          <div class="skill-card-head"><i class="fa-solid fa-cloud-arrow-up"></i><h3>Cloud &amp; Deployment</h3></div>
+          <ul class="skill-bars">
+            <li><span>Docker</span><div class="bar"><i style="--w:80%"></i></div></li>
+            <li><span>Digital Ocean</span><div class="bar"><i style="--w:82%"></i></div></li>
+            <li><span>cPanel</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>FileZilla</span><div class="bar"><i style="--w:85%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal-up" data-delay="200">
+        <div class="glass-card skill-card">
+          <div class="skill-card-head"><i class="fa-solid fa-robot"></i><h3>AI-Assisted Dev</h3></div>
+          <ul class="skill-bars">
+            <li><span>GitHub Copilot</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>Claude Code</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>Prompt Engineering</span><div class="bar"><i style="--w:85%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section-block">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/experience</p>
+    <h2 class="section-title reveal-up">Experience</h2>
+    <p class="section-sub reveal-up">A commit log of where Haribabu has shipped code.</p>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot current"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-card-head">
+            <div>
+              <h3>Web Developer</h3>
+              <span class="timeline-company">Warely Technology</span>
+            </div>
+            <span class="timeline-date mono">Nov 2025 — Present</span>
+          </div>
+          <ul class="timeline-list">
+            <li>Developed and maintained the Laravel/PHP backend for the WarelyPOS ecosystem (POS, Kiosk, KDS, ODS) and the Tompang on-demand taxi booking platform.</li>
+            <li>Built RESTful APIs for order management, driver dispatching, payments, reporting, and third-party integrations.</li>
+            <li>Built driver dispatching with dynamic pricing and an admin panel covering transaction reports, user management, and refunds.</li>
+            <li>Integrated Razorpay, RapydPay, Twilio SMS, Firebase Notifications, and WebSockets; managed tax APIs and secured endpoints with CAPTCHA and RBAC middleware.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up" data-delay="150">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-card-head">
+            <div>
+              <h3>Web Developer</h3>
+              <span class="timeline-company">Elroi Software Solutions</span>
+            </div>
+            <span class="timeline-date mono">Feb 2023 — Oct 2025</span>
+          </div>
+          <ul class="timeline-list">
+            <li>Developed full-stack applications using PHP, Laravel, React.js, and jQuery across CRM, Accounting, Inventory, and Church Management domains.</li>
+            <li>Built RESTful APIs following MVC architecture; integrated Razorpay, cron jobs, automated emails, and database backup/restore automation.</li>
+            <li>Developed reports, dashboards, and Excel/PDF exports, plus dynamic UI components using React Hooks and Context API.</li>
+            <li>Managed authentication, session/token-based access, and deployment via cPanel, FileZilla, and Git/GitHub.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section-block alt-bg">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/projects</p>
+    <h2 class="section-title reveal-up">Key Projects</h2>
+    <p class="section-sub reveal-up">Production systems Haribabu has built and shipped for clients.</p>
+
+    <div class="row g-4">
+
+      <div class="col-lg-4 reveal-up">
+        <div class="glass-card project-card">
+          <div class="project-thumb" data-icon="pos">
+            <i class="fa-solid fa-cash-register"></i>
+          </div>
+          <div class="project-body">
+            <h3>Warely POS</h3>
+            <p class="project-tag mono">Point-of-Sale &amp; Food Delivery Ecosystem</p>
+            <p>RESTful APIs for order management, payments, reporting and system integrations, with a Digital QR ordering interface and real-time sync between ordering and POS. Firebase push notifications and Razorpay/RapydPay payment flows are built in, alongside Malaysian MyInvois and Biztory tax integrations.</p>
+            <div class="tech-tags">
+              <span>Laravel 10</span><span>PHP 8.2</span><span>React.js</span><span>MySQL</span><span>Redis</span><span>Razorpay</span><span>Firebase</span>
+            </div>
+            <span class="project-status mono"><i class="fa-solid fa-lock"></i> Confidential client project</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 reveal-up" data-delay="150">
+        <div class="glass-card project-card">
+          <div class="project-thumb" data-icon="taxi">
+            <i class="fa-solid fa-car-side"></i>
+          </div>
+          <div class="project-body">
+            <h3>Tompang</h3>
+            <p class="project-tag mono">On-Demand Taxi Booking Platform</p>
+            <p>Backend for a ride-hailing platform with OTP-verified registration and Sanctum-based RBAC, automated driver dispatching with dynamic pricing and calendar availability, and a unified JSON response layer via custom Laravel macros. Twilio, Pusher/Reverb, and OneMap SG geocoding power the real-time layer.</p>
+            <div class="tech-tags">
+              <span>Laravel 10</span><span>PHP 8.1</span><span>MySQL</span><span>Sanctum</span><span>Pusher/Reverb</span><span>Twilio</span><span>Docker</span>
+            </div>
+            <span class="project-status mono"><i class="fa-solid fa-lock"></i> Confidential client project</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 reveal-up" data-delay="300">
+        <div class="glass-card project-card">
+          <div class="project-thumb" data-icon="suite">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <div class="project-body">
+            <h3>Abacux · CRM · Church Suite</h3>
+            <p class="project-tag mono">Accounting, CRM &amp; Church Management</p>
+            <p>Full-stack modules across three products: Abacux cloud accounting (invoicing, billing, delivery challans, bill of materials), SIA India's CRM (leads, contacts, reminders, chart-driven admin dashboard), and a Church Management System with member tracking, event management, and Razorpay giving.</p>
+            <div class="tech-tags">
+              <span>Laravel 10</span><span>PHP 8.2</span><span>React.js</span><span>PostgreSQL</span><span>MySQL</span><span>Razorpay</span>
+            </div>
+            <span class="project-status mono"><i class="fa-solid fa-lock"></i> Confidential client project</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education" class="section-block">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/education</p>
+    <h2 class="section-title reveal-up">Education</h2>
+
+    <div class="timeline timeline-compact">
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-card-head">
+            <div>
+              <h3>Bachelor of Engineering — Computer Science Engineering</h3>
+              <span class="timeline-company">Anna University, University College of Engineering, Nagercoil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up" data-delay="150">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-card-head">
+            <div>
+              <h3>Higher Secondary — Computer Science</h3>
+              <span class="timeline-company">Nadar Higher Secondary School</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements" class="section-block alt-bg">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/achievements</p>
+    <h2 class="section-title reveal-up">Achievements</h2>
+    <p class="section-sub reveal-up">Highlights pulled from real project work.</p>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal-up">
+        <div class="glass-card achievement-card">
+          <i class="fa-solid fa-route"></i>
+          <h3>Dispatch at Scale</h3>
+          <p>Built automated driver dispatching with dynamic pricing and buffer-time overlap detection for Tompang.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal-up" data-delay="100">
+        <div class="glass-card achievement-card">
+          <i class="fa-solid fa-church"></i>
+          <h3>Led a Full System</h3>
+          <p>Led development of a full-featured Church Management System, from member tracking to payments.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal-up" data-delay="200">
+        <div class="glass-card achievement-card">
+          <i class="fa-solid fa-money-check-dollar"></i>
+          <h3>Multi-Gateway Payments</h3>
+          <p>Integrated Razorpay and RapydPay across POS, taxi, and CRM platforms with full payment-flow handling.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal-up" data-delay="300">
+        <div class="glass-card achievement-card">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Event-Driven Architecture</h3>
+          <p>Implemented Laravel Events/Listeners with Turnstile CAPTCHA and RBAC to secure real-time endpoints.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH STACK ============ -->
+<section id="stack" class="section-block">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/stack</p>
+    <h2 class="section-title reveal-up">Tech Stack</h2>
+    <p class="section-sub reveal-up">Only the technologies Haribabu actually works with.</p>
+
+    <div class="stack-grid" id="stackGrid">
+      <div class="stack-item reveal-up"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+      <div class="stack-item reveal-up" data-delay="50"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+      <div class="stack-item reveal-up" data-delay="100"><i class="devicon-bootstrap-plain colored"></i><span>Bootstrap</span></div>
+      <div class="stack-item reveal-up" data-delay="150"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+      <div class="stack-item reveal-up" data-delay="200"><i class="devicon-jquery-plain colored"></i><span>jQuery</span></div>
+      <div class="stack-item reveal-up" data-delay="250"><i class="devicon-react-original colored"></i><span>React</span></div>
+      <div class="stack-item reveal-up"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+      <div class="stack-item reveal-up" data-delay="50"><i class="devicon-laravel-plain colored"></i><span>Laravel</span></div>
+      <div class="stack-item reveal-up" data-delay="100"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+      <div class="stack-item reveal-up" data-delay="150"><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></div>
+      <div class="stack-item reveal-up" data-delay="200"><i class="devicon-redis-plain colored"></i><span>Redis</span></div>
+      <div class="stack-item reveal-up" data-delay="250"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+      <div class="stack-item reveal-up"><i class="devicon-github-original colored"></i><span>GitHub</span></div>
+      <div class="stack-item reveal-up" data-delay="50"><i class="devicon-docker-plain colored"></i><span>Docker</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section-block alt-bg">
+  <div class="container">
+    <p class="eyebrow mono reveal-up">~/contact</p>
+    <h2 class="section-title reveal-up">Let's Build Something</h2>
+    <p class="section-sub reveal-up">Open to full-stack roles and freelance projects — reach out any way that works for you.</p>
+
+    <div class="row g-4">
+      <div class="col-lg-5 reveal-up">
+        <div class="glass-card contact-info-card">
+          <a href="mailto:harisantharam99@gmail.com" class="contact-row">
+            <i class="fa-regular fa-envelope"></i>
+            <div><span class="info-label mono">Email</span><span class="info-value">harisantharam99@gmail.com</span></div>
+          </a>
+          <a href="tel:+918015682346" class="contact-row">
+            <i class="fa-solid fa-phone"></i>
+            <div><span class="info-label mono">Phone</span><span class="info-value">+91 80156 82346</span></div>
+          </a>
+          <div class="contact-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><span class="info-label mono">Location</span><span class="info-value">Madurai, Tamil Nadu, India</span></div>
+          </div>
+          <a href="https://www.linkedin.com/in/haribabu-s-841433166" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <div><span class="info-label mono">LinkedIn</span><span class="info-value">/in/haribabu-s-841433166</span></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal-up" data-delay="150">
+        <form class="glass-card contact-form" id="contactForm" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="cf-name" class="form-label mono">Name</label>
+              <input type="text" class="form-control" id="cf-name" name="name" placeholder="Your name" required>
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="cf-email" class="form-label mono">Email</label>
+              <input type="email" class="form-control" id="cf-email" name="email" placeholder="you@example.com" required>
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+            <div class="col-12">
+              <label for="cf-message" class="form-label mono">Message</label>
+              <textarea class="form-control" id="cf-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <div class="invalid-feedback">Please enter a message.</div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary-grad w-100 w-md-auto">
+                <i class="fa-regular fa-paper-plane me-2"></i>Send Message
+              </button>
+              <span class="form-status mono" id="formStatus" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <a href="#hero" class="footer-brand mono">&lt;Haribabu/&gt;</a>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/haribabu-s-841433166" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:harisantharam99@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        <a href="tel:+918015682346" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <hr>
+    <p class="footer-copy mono">© <span id="year"></span> Haribabu S. Built with HTML, CSS &amp; JavaScript.</p>
+  </div>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+</footer>
+
+<!-- Bootstrap Bundle -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js" defer></script>
+</body>
+</html>
